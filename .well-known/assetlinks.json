@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.pipbox",
+    "sha256_cert_fingerprints": ["76:3A:6B:87:49:82:A0:06:A2:E7:83:08:34:66:BB:F5:95:6D:5C:87:02:56:79:5A:81:ED:EE:D8:7E:98:75:0D"]
+  }
+}]
