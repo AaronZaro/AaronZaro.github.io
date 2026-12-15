@@ -31,7 +31,7 @@
 </main>
 <script>
   // only an invite code gets into the link, never anything else from the address
-  var m = /^#(PBH1[A-HJ-NP-Z2-9]{60,140})$/i.exec(location.hash), text = document.getElementById('text');
+  var m = /^#(PBH[12][A-HJ-NP-Z2-9]{60,300})$/i.exec(location.hash), text = document.getElementById('text');
   if (!m) {
     document.getElementById('title').textContent = 'There is no invite in this link';
     text.textContent = 'Ask your friend to send it again, and open the whole link.';
